@@ -351,6 +351,13 @@ html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3,html[lang="ko"] .hero h
 .pvid{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center center;z-index:2;border-radius:34px;background:#f6f3ec;padding:34px 0 10px;box-sizing:border-box;display:none}
 .pvid{display:block!important}
 html[lang="ko"] .phone .notch{opacity:.85}
+.pplay{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;border:0;background:rgba(31,61,51,.85);color:#fff;font-size:24px;display:none;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.teasers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}
+.tz{background:#fffdf8;border:1px solid #e4dccb;border-radius:12px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:6px}
+.tz b{font-size:17px;color:#1f3d33}.tz>span{color:#5d5a52;font-size:15px;line-height:1.6}
+.soonbox{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;background:#eaf3e2;border:1px solid #c9dcc0;border-radius:12px;padding:18px 20px}
+.soonbox b{font-size:16px;color:#1f3d33;flex:1 1 100%}.soonbox>span{color:#4d5a50;flex:1 1 auto}
+@media(max-width:700px){.teasers{grid-template-columns:1fr}}
 </style>
 </head><body><a class="skip" href="#try">암송 체험 / Try the demo</a><header class="bar"><div class="in" style="position:relative">
   <a class="brand" href="#home"><span class="seal logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="146 20 128 128" aria-hidden="true"><g fill="#a8833a"><path d="M164 34 Q186 28 203 34 L203 70 L164 70 Z"/><path d="M217 34 Q234 28 256 34 L256 70 L217 70 Z"/><path d="M164 84 L203 84 L203 140 Q186 134 164 140 Z"/><path d="M217 84 L256 84 L256 140 Q234 134 217 140 Z"/></g></svg></span><span><span class="en">Amen Seowon</span><span class="ko">아멘서원</span><small>AMEN PRESS</small></span></a>
@@ -376,7 +383,7 @@ html[lang="ko"] .phone .notch{opacity:.85}
       <div class="phoneWrap">
         <div class="phone" id="phone" aria-label="Animated demonstration of the app">
           <div class="notch"></div>
-          <div class="scr"><video class="pvid" id="pVid" muted loop playsinline preload="metadata" src="demo_ko.mp4" aria-label="App screen recording"></video>
+          <div class="scr">
             <div class="ptop"><span id="pCard">Card 0009</span><span class="pst" id="pStage">🌱</span></div>
             <div class="pref" id="pRef">John 3:16</div>
             <div class="pgk" id="pGk"></div>
@@ -427,85 +434,18 @@ html[lang="ko"] .phone .notch{opacity:.85}
   </div>
 </div></section>
 <section><div class="in"><div class="cta"><div><h2><span class="en">See the method on a real card</span><span class="ko">실제 카드로 암송 비법을 확인하십시오</span></h2><p><span class="en">Three stages, about a minute.</span><span class="ko">세 단계, 1분이면 됩니다.</span></p></div><a class="btn" href="#try"><span class="en">Try a card</span><span class="ko">카드 체험하기</span></a></div></div></section>
-</main><main class="view" id="v-method"><div class="pagehead"><div class="in"><span class="eyebrow"><span class="en">The Method</span><span class="ko">암송 비법</span></span><h1><span class="en">How Keyword Scripture Memory works</span><span class="ko">Keyword Scripture Memory 암송 원리</span></h1><p class="lede" style="margin-top:10px"><span class="en">Keywords taken word for word from the ESV, a number-to-sound code for every reference, and a calendar that brings each card back at the right time.</span><span class="ko">ESV 본문에서 그대로 뽑은 키워드, 장절마다 숫자를 소리로 바꾸는 장절 키워드, 그리고 카드를 알맞은 때에 다시 불러오는 복습 달력.</span></p></div></div><section>
+</main><main class="view" id="v-method"><div class="pagehead"><div class="in"><span class="eyebrow"><span class="en">The Method</span><span class="ko">암송 비법</span></span><h1><span class="en">How Keyword Scripture Memory works</span><span class="ko">중범위 성경암송 원리</span></h1><p class="lede" style="margin-top:10px"><span class="en">Keywords from the text, a memorable picture for every reference, and a calendar that brings each card back at the right time.</span><span class="ko">말씀 중범위, 장절 좌표, 복습 달력. 이 세 가지로 한 번 외운 말씀을 평생 지킵니다.</span></p></div></div><section>
   <div class="in">
     <span class="eyebrow"><span class="en">The method at a glance</span><span class="ko">한눈에 보는 암송 비법</span></span>
     <h2><span class="en">Memory lives in the middle range</span><span class="ko">기억은 중범위에 산다</span></h2>
-    <p class="lede"><span class="en">A whole verse is too much to hold at once. A single initial is too little to bring it back. Between them lies a middle range: a few keywords per phrase, taken word for word from the text. Repeated often, they become a path the memory can always walk again.</span><span class="ko">구절 전체는 한꺼번에 붙잡기에 너무 많고, 첫 글자 하나는 다시 떠올리기에 너무 적습니다. 그 사이가 중범위입니다. 본문에서 그대로 뽑은 몇 낱말을 군 단위로 묶어 거듭 반복하면, 기억이 언제든 다시 걸어갈 수 있는 길이 납니다.</span></p>
-    <div class="glance">
-      <div class="layer">
-        <span class="tagl"><span class="en">Too much</span><span class="ko">너무 많음</span></span>
-        <div class="big"><span class="en">For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.</span><span class="ko">하나님이 세상을 이처럼 사랑하사 독생자를 주셨으니 이는 그를 믿는 자마다 멸망하지 않고 영생을 얻게 하려 하심이라</span></div>
-        <div class="verdict"><span class="en">Read many times, yet it fades within weeks.</span><span class="ko">여러 번 읽어도 몇 주면 흐려집니다.</span></div>
-      </div>
-      <div class="layer mid">
-        <span class="tagl"><span class="en">The middle range</span><span class="ko">중범위</span></span>
-        <div class="chips"><span class="en"><span class="chip" style="background:var(--c5)">Loved World Son</span> <span class="chip" style="background:var(--c1)">Believes Perish Life</span></span><span class="ko"><span class="chip" style="background:var(--c1)">세상사랑독생자</span> <span class="chip" style="background:var(--c5)">믿는자멸망영생</span></span></div>
-        <div class="big" style="font-size:16px;color:var(--sub)"><span class="en">Two groups, six words, all from the verse itself.</span><span class="ko">두 군, 모두 본문 낱말 그대로입니다.</span></div>
-        <div class="verdict" style="color:var(--greenInk)"><span class="en">Short enough to repeat 500 times. Rich enough to rebuild the verse.</span><span class="ko">500번 반복할 만큼 짧고, 구절을 다시 세울 만큼 넉넉합니다.</span></div>
-      </div>
-      <div class="layer">
-        <span class="tagl"><span class="en">Too little</span><span class="ko">너무 적음</span></span>
-        <div class="big" style="font-size:26px;letter-spacing:.2em"><span class="en">F G S L…</span><span class="ko">하 세 이 사…</span></div>
-        <div class="verdict"><span class="en">Easy to say, hard to turn back into words.</span><span class="ko">말하기는 쉬워도 본문으로 되살리기 어렵습니다.</span></div>
-      </div>
+    <p class="lede"><span class="en">A whole verse is too much to hold at once. A single initial is too little to bring it back. Between them lies a middle range, and that is where lasting memory is built.</span><span class="ko">구절 전체는 한꺼번에 붙잡기에 너무 많고, 첫 글자 하나는 다시 떠올리기에 너무 적습니다. 그 사이, 중범위에 평생 가는 기억의 길이 있습니다.</span></p>
+    <div class="teasers">
+      <div class="tz"><b><span class="en">Keywords</span><span class="ko">말씀 중범위</span></b><span><span class="en">A few words, straight from the text.</span><span class="ko">본문 그대로의 몇 낱말로 구절 전체를 붙잡습니다.</span></span></div>
+      <div class="tz"><b><span class="en">Reference keywords</span><span class="ko">장절 좌표</span></b><span><span class="en">Book, chapter and verse become one picture.</span><span class="ko">책 이름과 장·절이 한 장면으로 떠오릅니다.</span></span></div>
+      <div class="tz"><b><span class="en">Review calendar</span><span class="ko">복습 달력</span></b><span><span class="en">Each card returns at the right time.</span><span class="ko">카드마다 알맞은 때에 다시 돌아옵니다.</span></span></div>
     </div>
-
-    <div class="flow" role="img" aria-label="How one card is built: the reference John 3:16 becomes the reference keywords John Ma Teach, a memory hook joins them to the verse keywords, and the keywords unfold into the full verse.">
-      <svg viewBox="0 0 1000 210" xmlns="http://www.w3.org/2000/svg">
-        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--green)"/></marker></defs>
-        <g font-family="Source Sans 3, Arial, sans-serif">
-          <rect x="4" y="40" width="170" height="120" rx="14" fill="var(--paper)" stroke="var(--line)"/>
-          <text x="89" y="70" text-anchor="middle" font-size="13" font-weight="800" fill="var(--sub)" letter-spacing="1.5" class="en">1 · REFERENCE</text><text x="89" y="70" text-anchor="middle" font-size="13" font-weight="800" fill="var(--sub)" letter-spacing="1.5" class="ko">1 · 장절</text>
-          <text x="89" y="112" text-anchor="middle" font-size="28" font-weight="700" fill="var(--ink)" font-family="Literata, Georgia, serif" class="en">John 3:16</text><text x="89" y="112" text-anchor="middle" font-size="28" font-weight="700" fill="var(--ink)" font-family="Literata, Georgia, serif" class="ko">요 3:16</text>
-          <text x="89" y="142" text-anchor="middle" font-size="14" fill="var(--sub)" class="en">book · chapter · verse</text><text x="89" y="142" text-anchor="middle" font-size="14" fill="var(--sub)" class="ko">책 · 장 · 절</text>
-          <line x1="178" y1="100" x2="238" y2="100" stroke="var(--green)" stroke-width="2.5" marker-end="url(#ar)"/>
-          <rect x="244" y="40" width="210" height="120" rx="14" fill="var(--paper)" stroke="var(--green)" stroke-width="2"/>
-          <text x="349" y="70" text-anchor="middle" font-size="13" font-weight="800" fill="var(--green)" letter-spacing="1.5" class="en">2 · REFERENCE KEYWORDS</text><text x="349" y="70" text-anchor="middle" font-size="13" font-weight="800" fill="var(--green)" letter-spacing="1.5" class="ko">2 · 장절 키워드</text>
-          <text x="349" y="110" text-anchor="middle" font-size="26" font-weight="800" fill="var(--green)" class="en">John Ma Teach</text><text x="349" y="110" text-anchor="middle" font-size="26" font-weight="800" fill="var(--green)" class="ko">요상시 욕</text>
-          <text x="349" y="142" text-anchor="middle" font-size="14" fill="var(--sub)" class="en">John · 3 = m · 16 = t + ch</text><text x="349" y="142" text-anchor="middle" font-size="14" fill="var(--sub)" class="ko">요 · 상(3) · 시욕(16)</text>
-          <line x1="458" y1="100" x2="518" y2="100" stroke="var(--green)" stroke-width="2.5" marker-end="url(#ar)"/>
-          <rect x="524" y="40" width="210" height="120" rx="14" fill="var(--paper)" stroke="var(--line)"/>
-          <text x="629" y="70" text-anchor="middle" font-size="13" font-weight="800" fill="var(--sub)" letter-spacing="1.5" class="en">3 · MEMORY HOOK</text><text x="629" y="70" text-anchor="middle" font-size="13" font-weight="800" fill="var(--sub)" letter-spacing="1.5" class="ko">3 · 착안점</text>
-          <text x="629" y="103" text-anchor="middle" font-size="16" fill="var(--ink)" font-style="italic" font-family="Literata, Georgia, serif" class="en">John's Ma Salome</text><text x="629" y="103" text-anchor="middle" font-size="16" fill="var(--ink)" font-style="italic" font-family="Literata, Georgia, serif" class="ko">요상시(항상) 욕하는</text>
-          <text x="629" y="125" text-anchor="middle" font-size="16" fill="var(--ink)" font-style="italic" font-family="Literata, Georgia, serif" class="en">teaches him…</text><text x="629" y="125" text-anchor="middle" font-size="16" fill="var(--ink)" font-style="italic" font-family="Literata, Georgia, serif" class="ko">자야! 독생자 믿어라</text>
-          <text x="629" y="148" text-anchor="middle" font-size="14" fill="var(--sub)" class="en">one picture joins both</text><text x="629" y="148" text-anchor="middle" font-size="14" fill="var(--sub)" class="ko">그림 하나로 둘을 잇다</text>
-          <line x1="738" y1="100" x2="798" y2="100" stroke="var(--green)" stroke-width="2.5" marker-end="url(#ar)"/>
-          <rect x="804" y="40" width="192" height="120" rx="14" fill="var(--paper)" stroke="var(--line)"/>
-          <text x="900" y="70" text-anchor="middle" font-size="13" font-weight="800" fill="var(--sub)" letter-spacing="1.5" class="en">4 · VERSE KEYWORDS</text><text x="900" y="70" text-anchor="middle" font-size="13" font-weight="800" fill="var(--sub)" letter-spacing="1.5" class="ko">4 · 말씀 키워드</text>
-          <rect x="822" y="86" width="156" height="26" rx="6" fill="var(--c5)"/>
-          <text x="900" y="105" text-anchor="middle" font-size="16" font-weight="800" fill="#c0281c" class="en">Loved World Son</text><text x="900" y="105" text-anchor="middle" font-size="16" font-weight="800" fill="#c0281c" class="ko">세상사랑독생자</text>
-          <rect x="822" y="118" width="156" height="26" rx="6" fill="var(--c1)"/>
-          <text x="900" y="137" text-anchor="middle" font-size="16" font-weight="800" fill="#c0281c" class="en">Believes Perish Life</text><text x="900" y="137" text-anchor="middle" font-size="16" font-weight="800" fill="#c0281c" class="ko">믿는자멸망영생</text>
-          <text x="500" y="196" text-anchor="middle" font-size="15" fill="var(--sub)" class="en">Listen and repeat the keywords until the full verse comes back on its own.</text><text x="500" y="196" text-anchor="middle" font-size="15" fill="var(--sub)" class="ko">구절 전체가 저절로 떠오를 때까지 키워드를 듣고 반복합니다.</text>
-        </g>
-      </svg>
-    </div>
-  </div>
-</section><section id="code">
-  <div class="in">
-    <span class="eyebrow"><span class="en">Reference keywords</span><span class="ko">장절 키워드</span></span>
-    <h2><span class="en">Every number has a sound</span><span class="ko">숫자마다 소리가 있다</span></h2>
-    <p class="lede"><span class="en">Chapter and verse numbers become consonant sounds, and the sounds become everyday words. Each digit has a picture to make the sound easy to keep.</span><span class="ko">책 이름과 장·절 숫자를 소리가 비슷한 우리말로 바꾸어, 장절이 한 문장 그림이 되게 합니다. 정해진 표를 따로 외우지 않고, 발음과 연상으로 가장 잘 떠오르는 말을 고릅니다.</span></p>
-    <div class="en"><div class="major" id="major"></div>
-    <div class="example"><b style="color:var(--green)">2 Pet 3:9 → Pity Ma Bow.</b> Pity = 2 Peter, Ma = m = 3, Bow = b = 9. <i>Pity moves the Lord, patient as a Ma, until sinners bow in repentance.</i></div></div><div class="ko"><div class="kocoord">
-      <div class="star"><span class="kr">눅 10:19-20</span><b>누가 시댁 식구를</b><small>누가 = 누가복음 · 시 = 10(십) · 식구 = 19(십구)</small></div>
-      <div><span class="kr">딤전 2:4</span><b>디저 이사</b><small>디저 = 딤전 · 이 = 2 · 사 = 4</small></div>
-      <div><span class="kr">벧후 3:9</span><b>주님을 배후로 삼구</b><small>배후 = 벧후 · 삼구 = 3·9</small></div>
-            <div><span class="kr">요 3:16</span><b>요상시 욕하는 자야!</b><small>요 = 요한복음 · 상 = 3 · 시욕 = 16(십육)</small></div>
-    </div>
-    <div class="example">장절 좌표는 녹색으로 맨 위에 두고, 그 아래 말씀 중범위(색 상자)를 군 단위로 이어 외웁니다. 좌표와 말씀을 한 문장으로 잇는 것이 착안점입니다. <i>누가 시댁 식구를 뱀 전갈 원수 해 귀신이라 했나?</i></div></div>
-  </div>
-</section><section class="alt">
-  <div class="in twoCol">
-    <div>
-      <span class="eyebrow"><span class="en">Keeping what you learned</span><span class="ko">외운 말씀 지키기</span></span>
-      <h2><span class="en">A 30-day review calendar</span><span class="ko">30일 복습 달력</span></h2>
-      <p><span class="en">Each card is placed on a date. Every day the learner reviews only the cards on today's date, marks them ○ (recalled), ⊗ (needed a hint) or ✕ (missed), and moves them to a later day. Cards that are known move further away; cards that slip come back sooner.</span><span class="ko">카드마다 날짜 칸에 꽂아 둡니다. 날마다 오늘 날짜에 꽂힌 카드만 복습하고 ○(떠오름), ⊗(힌트 필요), ✕(못 떠올림)로 표시한 뒤 다른 날로 보냅니다. 잘 아는 카드는 멀리, 흔들리는 카드는 가까이 보냅니다.</span></p>
-      <p><span class="en">Learners study in small rotations of three to seven cards, so memory settles through many short returns rather than one long effort.</span><span class="ko">세 장에서 일곱 장씩 돌려 가며 공부하므로, 한 번의 긴 씨름이 아니라 여러 번의 짧은 반복으로 기억이 자리 잡습니다.</span></p>
-      <p class="note"><span class="en">Courses: Seed 57 · Sprout 236 · Ear 551 · Fruit 915 · Hundredfold 1,379 cards.</span><span class="ko">과정: 씨앗 57 · 새싹 236 · 이삭 551 · 열매 915 · 백배 1,379장</span></p>
-    </div>
-    <div class="cal" id="cal" role="img" aria-label="A 30-day calendar with review cards placed on many dates and today highlighted"></div>
+    <div class="soonbox"><b><span class="en">The full method is coming with the app.</span><span class="ko">자세한 암송 비법과 앱 사용 영상은 출시와 함께 공개합니다.</span></b><span><span class="en">For now, try one card for yourself.</span><span class="ko">지금은 카드 한 장으로 먼저 맛보십시오.</span></span><a class="btn" href="#try"><span class="en">Try a card</span><span class="ko">카드 체험하기</span></a></div>
+    <div id="ar" hidden></div><div id="code" hidden></div><div id="major" hidden></div><div id="cal" hidden></div>
   </div>
 </section></main><main class="view" id="v-try"><div class="pagehead"><div class="in"><span class="eyebrow"><span class="en">Live demonstration</span><span class="ko">직접 체험</span></span><h1><span class="en">Try a card</span><span class="ko">카드 체험하기</span></h1><p class="lede" style="margin-top:10px"><span class="en">Choose a passage and walk through the three stages a learner uses every day.</span><span class="ko">구절을 하나 고르고, 날마다 쓰는 세 단계를 따라가 보십시오.</span></p></div></div><section>
   <div class="in">
@@ -826,7 +766,13 @@ $('phonePause').onclick=function(){paused=!paused;timers.forEach(clearTimeout);t
 <script>document.addEventListener('click',function(e){if(e.target.closest('button,a')){try{navigator.vibrate&&navigator.vibrate(10);}catch(x){}}});</script>
 <script>(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('revealed');io.unobserve(e.target)}})},{threshold:.08});function scan(){document.querySelectorAll('.view.show section > .in').forEach(function(el){if(!el.classList.contains('reveal-ready')){el.classList.add('reveal-ready');io.observe(el)}})}scan();window.addEventListener('hashchange',scan);})();</script><script>
 (function(){var v=document.getElementById('pVid');if(!v)return;
-function sync(){try{var want=document.documentElement.lang==='ko'?'demo_ko.mp4':'demo_en.mp4';if(v.getAttribute('src')!==want){v.setAttribute('src',want);v.load();}var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
+var btn=document.getElementById('pPlay');v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');
+function go(){var p;try{p=v.play();}catch(e){}if(p&&p.then){p.then(function(){if(btn)btn.style.display='none';}).catch(function(){if(btn)btn.style.display='flex';});}}
+function sync(){try{var ko=document.documentElement.lang==='ko',want=ko?'demo_ko.mp4':'demo_en.mp4';if(v.getAttribute('src')!==want){v.setAttribute('poster',ko?'demo_ko.jpg':'demo_en.jpg');v.setAttribute('src',want);v.load();}go();}catch(e){}}
+if(btn)btn.addEventListener('click',function(e){e.preventDefault();go();});
+v.addEventListener('playing',function(){if(btn)btn.style.display='none';});
+['touchstart','click','scroll'].forEach(function(ev){window.addEventListener(ev,function once(){if(v.paused)go();},{passive:true,once:true});});
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&v.paused)go();});
 var prev=window._phoneRestart;window._phoneRestart=function(){if(prev)try{prev.apply(this,arguments);}catch(e){}sync();};
 new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();
