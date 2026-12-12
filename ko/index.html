@@ -420,7 +420,7 @@ html[lang="ko"] .mx .en{display:none!important}html:not([lang="ko"]) .mx .ko{dis
 </style><style id="phonefit">/* 폰: 글자 약 2~3px 작게, 본문 양쪽 정렬 */
 @media (max-width:600px){
  body{zoom:.86}
- p,li,.lead,.desc,dd{text-align:justify;text-justify:inter-character;word-break:keep-all;overflow-wrap:break-word}
+ p,li,.lead,.desc,dd{text-align:left;word-break:keep-all;overflow-wrap:break-word}
  h1,h2,h3,.t,.cover *{text-align:inherit}
 }
 </style><script>/* 음성 재생: 안드로이드·삼성 인터넷·아이폰 호환 */
@@ -489,7 +489,7 @@ footer .bizinfo{margin:10px 0 4px!important}
 #v-books .qt blockquote,#v-books .qt.lead blockquote{font-size:14.5px!important;line-height:1.6!important;font-weight:400!important;font-family:inherit!important}
 #v-books .qt .stars{font-size:11px!important;letter-spacing:1px!important}
 #v-books .qt figcaption{font-size:12.5px!important}
-</style></head><body><a class="skip" href="#try">암송 체험 / Try the demo</a><header class="bar"><div class="in" style="position:relative">
+</style><style id="leftalign">p,li,dd,.lede,blockquote{text-align:justify!important;text-align-last:left!important;text-justify:inter-character}.meta,.bauth,.btitle,.note,figcaption,.pp,.ed,h1,h2,h3{text-align:left!important}</style></head><body><a class="skip" href="#try">암송 체험 / Try the demo</a><header class="bar"><div class="in" style="position:relative">
   <a class="brand" href="#home"><span class="seal logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="146 20 128 128" aria-hidden="true"><g fill="#a8833a"><path d="M164 34 Q186 28 203 34 L203 70 L164 70 Z"/><path d="M217 34 Q234 28 256 34 L256 70 L217 70 Z"/><path d="M164 84 L203 84 L203 140 Q186 134 164 140 Z"/><path d="M217 84 L256 84 L256 140 Q234 134 217 140 Z"/></g></svg></span><span><span class="en">Amen Seowon</span><span class="ko">아멘서원</span><small>AMEN PRESS</small></span></a>
   <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
   <ul class="menu" id="menu">
@@ -950,7 +950,7 @@ var prev=window._phoneRestart;window._phoneRestart=function(){if(prev)try{prev.a
 new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();
 </script>
-<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v41 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
+<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v44 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
 (function(){try{var cur=(document.getElementById('siteVer')||{}).textContent||'';
 fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){
 var m=t.match(/id="siteVer"[^>]*>([^<]*)</);if(m&&m[1].trim()!==cur.trim()&&!sessionStorage.getItem('amsvReload')){

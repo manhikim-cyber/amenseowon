@@ -18,7 +18,7 @@ h1{color:var(--g);font-size:clamp(26px,3.2vw,38px);margin:4px 0 2px;line-height:
 .facts{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}.facts span{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:3px 11px;font-size:13.5px}
 .price{margin:10px 0 0;font-size:15px}.price b{color:var(--g)}
 h2{color:var(--g);font-size:clamp(20px,2.2vw,26px);margin:38px 0 10px;border-top:1px solid var(--line);padding-top:22px}
-p{text-align:justify}.sub,.auth,.price,.sig{text-align:left!important}
+p{text-align:justify;text-align-last:left;text-justify:inter-character}.sub,.auth,.price,.sig{text-align:left!important}
 .toc{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 24px}
 .toc li{padding:7px 0;border-bottom:1px dotted var(--line);font-size:15.5px}.toc li b{color:var(--gold);display:inline-block;min-width:3.2em}
 .quote{background:var(--card);border-left:3px solid var(--gold);padding:16px 20px;margin:0}
@@ -26,6 +26,22 @@ p{text-align:justify}.sub,.auth,.price,.sig{text-align:left!important}
 .who{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.who div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;font-size:15px}
 .foot{margin-top:40px;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:14px}
 @media (max-width:640px){.hero{grid-template-columns:118px 1fr;gap:16px}.toc{grid-template-columns:1fr}.who{grid-template-columns:1fr}body{font-size:15.5px}.sub{font-size:15.5px}}
+</style><style id="dense">/* 글자·간격 줄여 한눈에 */
+body{font-size:15px!important;line-height:1.62!important}
+.w{max-width:960px!important}
+.hero{margin:16px 0 6px!important}
+h1{font-size:clamp(21px,2.2vw,26px)!important}
+.sub{font-size:15px!important;margin:0 0 4px!important}.auth{margin:0 0 6px!important;font-size:14px}
+.facts span{font-size:12.5px!important;padding:2px 9px!important}.price{font-size:14px!important;margin-top:6px!important}
+h2{font-size:17px!important;margin:22px 0 8px!important;padding-top:14px!important}
+p{margin:0 0 8px!important}
+.toc{grid-template-columns:repeat(3,1fr)!important;gap:0 18px!important}
+.toc li{padding:3px 0!important;font-size:13.5px!important}.toc li b{min-width:3em!important;font-size:12.5px}
+.quote{padding:10px 14px!important}.quote p{font-size:14px!important;margin:0 0 6px!important}
+.sig{font-size:12.5px!important;margin-top:2px!important}
+.who{gap:8px!important}.who div{padding:8px 11px!important;font-size:13.5px!important}
+.cta{padding:12px 14px!important;font-size:14px;margin-top:18px!important}
+@media (max-width:640px){.toc{grid-template-columns:1fr 1fr!important}.toc li{font-size:13px!important}body{font-size:14.5px!important}}
 </style></head><body><div class="w">
 <div class="top"><a href="./#books"><b>아멘서원</b> · <span class="ko">도서</span><span class="en">Books</span></a><button class="lang" id="lang" type="button">EN · 한국어</button></div>
 
@@ -50,26 +66,26 @@ p{text-align:justify}.sub,.auth,.price,.sig{text-align:left!important}
 
 <h2><span class="ko">목차</span><span class="en">Contents</span></h2>
 <ol class="toc">
-<li><b>1장</b><span class="ko">기독교 진리란 무엇인가</span><span class="en">What Is Christian Truth?</span></li>
-<li><b>2장</b><span class="ko">삼위 하나님은 어떤 분이신가</span><span class="en">Who Is the Triune God?</span></li>
-<li><b>3장</b><span class="ko">천지창조의 비밀과 인간의 본질</span><span class="en">The Mystery of Creation and the Nature of Man</span></li>
-<li><b>4장</b><span class="ko">죄의 본질과 사탄의 역사</span><span class="en">The Nature of Sin and the Work of Satan</span></li>
-<li><b>5장</b><span class="ko">잃어버린 에덴, 그 회복의 길</span><span class="en">Eden Lost and the Way of Restoration</span></li>
-<li><b>6장</b><span class="ko">믿음, 십자가, 부활의 원리</span><span class="en">Faith, the Cross and the Resurrection</span></li>
-<li><b>7장</b><span class="ko">참된 믿음이란 무엇인가</span><span class="en">What Is True Faith?</span></li>
-<li><b>8장</b><span class="ko">믿음이 뿌리내리는 마음</span><span class="en">The Heart Where Faith Takes Root</span></li>
-<li><b>9장</b><span class="ko">참된 회개란 무엇인가</span><span class="en">What Is True Repentance?</span></li>
-<li><b>10장</b><span class="ko">소망, 아골 골짜기에서 비전으로</span><span class="en">Hope: From the Valley of Achor to a Vision</span></li>
-<li><b>11장</b><span class="ko">기도, 하늘 문을 여는 열쇠</span><span class="en">Prayer: The Key That Opens Heaven</span></li>
-<li><b>12장</b><span class="ko">안식일과 예배, 성도의 거룩한 본분</span><span class="en">Sabbath and Worship: The Saint's Holy Duty</span></li>
-<li><b>13장</b><span class="ko">믿음과 행함: 은혜에서 순종으로</span><span class="en">Faith and Works: From Grace to Obedience</span></li>
-<li><b>14장</b><span class="ko">하나님과 이웃을 향한 사랑</span><span class="en">Love for God and Neighbor</span></li>
-<li><b>15장</b><span class="ko">주님을 따르는 제자의 삶</span><span class="en">The Life of a Disciple</span></li>
-<li><b>16장</b><span class="ko">깊어지는 성화의 길</span><span class="en">The Deepening Way of Sanctification</span></li>
-<li><b>17장</b><span class="ko">하나님의 공의와 사랑의 본질</span><span class="en">The Nature of God's Justice and Love</span></li>
-<li><b>18장</b><span class="ko">하나님의 기준으로 서야 한다</span><span class="en">Standing on God's Standard</span></li>
-<li><b>19장</b><span class="ko">종말의 본질과 천년왕국의 영적 실체</span><span class="en">The Nature of the End and the Spiritual Reality of the Millennium</span></li>
-<li><b>20장</b><span class="ko">새 예루살렘 성과 영원한 하나님 나라</span><span class="en">The New Jerusalem and the Eternal Kingdom of God</span></li>
+<li><b><span class="ko">1장</span><span class="en">Ch. 1</span></b><span class="ko">기독교 진리란 무엇인가</span><span class="en">What Is Christian Truth?</span></li>
+<li><b><span class="ko">2장</span><span class="en">Ch. 2</span></b><span class="ko">삼위 하나님은 어떤 분이신가</span><span class="en">Who Is the Triune God?</span></li>
+<li><b><span class="ko">3장</span><span class="en">Ch. 3</span></b><span class="ko">천지창조의 비밀과 인간의 본질</span><span class="en">The Mystery of Creation and the Nature of Man</span></li>
+<li><b><span class="ko">4장</span><span class="en">Ch. 4</span></b><span class="ko">죄의 본질과 사탄의 역사</span><span class="en">The Nature of Sin and the Work of Satan</span></li>
+<li><b><span class="ko">5장</span><span class="en">Ch. 5</span></b><span class="ko">잃어버린 에덴, 그 회복의 길</span><span class="en">Eden Lost and the Way of Restoration</span></li>
+<li><b><span class="ko">6장</span><span class="en">Ch. 6</span></b><span class="ko">믿음, 십자가, 부활의 원리</span><span class="en">Faith, the Cross and the Resurrection</span></li>
+<li><b><span class="ko">7장</span><span class="en">Ch. 7</span></b><span class="ko">참된 믿음이란 무엇인가</span><span class="en">What Is True Faith?</span></li>
+<li><b><span class="ko">8장</span><span class="en">Ch. 8</span></b><span class="ko">믿음이 뿌리내리는 마음</span><span class="en">The Heart Where Faith Takes Root</span></li>
+<li><b><span class="ko">9장</span><span class="en">Ch. 9</span></b><span class="ko">참된 회개란 무엇인가</span><span class="en">What Is True Repentance?</span></li>
+<li><b><span class="ko">10장</span><span class="en">Ch. 10</span></b><span class="ko">소망, 아골 골짜기에서 비전으로</span><span class="en">Hope: From the Valley of Achor to a Vision</span></li>
+<li><b><span class="ko">11장</span><span class="en">Ch. 11</span></b><span class="ko">기도, 하늘 문을 여는 열쇠</span><span class="en">Prayer: The Key That Opens Heaven</span></li>
+<li><b><span class="ko">12장</span><span class="en">Ch. 12</span></b><span class="ko">안식일과 예배, 성도의 거룩한 본분</span><span class="en">Sabbath and Worship: The Saint's Holy Duty</span></li>
+<li><b><span class="ko">13장</span><span class="en">Ch. 13</span></b><span class="ko">믿음과 행함: 은혜에서 순종으로</span><span class="en">Faith and Works: From Grace to Obedience</span></li>
+<li><b><span class="ko">14장</span><span class="en">Ch. 14</span></b><span class="ko">하나님과 이웃을 향한 사랑</span><span class="en">Love for God and Neighbor</span></li>
+<li><b><span class="ko">15장</span><span class="en">Ch. 15</span></b><span class="ko">주님을 따르는 제자의 삶</span><span class="en">The Life of a Disciple</span></li>
+<li><b><span class="ko">16장</span><span class="en">Ch. 16</span></b><span class="ko">깊어지는 성화의 길</span><span class="en">The Deepening Way of Sanctification</span></li>
+<li><b><span class="ko">17장</span><span class="en">Ch. 17</span></b><span class="ko">하나님의 공의와 사랑의 본질</span><span class="en">The Nature of God's Justice and Love</span></li>
+<li><b><span class="ko">18장</span><span class="en">Ch. 18</span></b><span class="ko">하나님의 기준으로 서야 한다</span><span class="en">Standing on God's Standard</span></li>
+<li><b><span class="ko">19장</span><span class="en">Ch. 19</span></b><span class="ko">종말의 본질과 천년왕국의 영적 실체</span><span class="en">The Nature of the End and the Spiritual Reality of the Millennium</span></li>
+<li><b><span class="ko">20장</span><span class="en">Ch. 20</span></b><span class="ko">새 예루살렘 성과 영원한 하나님 나라</span><span class="en">The New Jerusalem and the Eternal Kingdom of God</span></li>
 </ol>
 
 <h2><span class="ko">추천사</span><span class="en">Foreword</span></h2>
