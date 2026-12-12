@@ -18,7 +18,7 @@ h1{color:var(--g);font-size:clamp(26px,3.2vw,38px);margin:4px 0 2px;line-height:
 .facts{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}.facts span{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:3px 11px;font-size:13.5px}
 .price{margin:10px 0 0;font-size:15px}.price b{color:var(--g)}
 h2{color:var(--g);font-size:clamp(20px,2.2vw,26px);margin:38px 0 10px;border-top:1px solid var(--line);padding-top:22px}
-p{text-align:justify;text-align-last:left;text-justify:inter-character}.sub,.auth,.price,.sig{text-align:left!important}
+p{text-align:justify;text-align-last:left;text-justify:auto}.sub,.auth,.price,.sig{text-align:left!important}
 .toc{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 24px}
 .toc li{padding:7px 0;border-bottom:1px dotted var(--line);font-size:15.5px}.toc li b{color:var(--gold);display:inline-block;min-width:3.2em}
 .quote{background:var(--card);border-left:3px solid var(--gold);padding:16px 20px;margin:0}
@@ -42,7 +42,7 @@ p{margin:0 0 8px!important}
 .who{gap:8px!important}.who div{padding:8px 11px!important;font-size:13.5px!important}
 .cta{padding:12px 14px!important;font-size:14px;margin-top:18px!important}
 @media (max-width:640px){.toc{grid-template-columns:1fr 1fr!important}.toc li{font-size:13px!important}body{font-size:14.5px!important}}
-</style></head><body><div class="w">
+</style><style id="tight">/* 글자·낱말 사이 좁힘 */html[lang="ko"] p,html[lang="ko"] li,html[lang="ko"] dd,html[lang="ko"] blockquote,html[lang="ko"] .lede,html[lang="ko"] .sds,html[lang="ko"] .note{letter-spacing:-.02em;word-spacing:-.12em;word-break:normal!important;overflow-wrap:anywhere}.toc li,.who div,.v,.srow *,nav li,.menu li,td,th{word-break:keep-all!important;text-align:left!important}</style></head><body><div class="w">
 <div class="top"><a href="./#books"><b>아멘서원</b> · <span class="ko">도서</span><span class="en">Books</span></a><button class="lang" id="lang" type="button">EN · 한국어</button></div>
 
 <div class="hero">
