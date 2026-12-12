@@ -480,6 +480,15 @@ footer .fcols a{display:inline!important;padding:0!important}
 footer p{margin:6px 0!important;font-size:12.5px!important;line-height:1.6!important}
 footer .bizinfo{margin:10px 0 4px!important}
 @media (max-width:600px){footer .fcols{gap:8px 18px!important}footer .flogo svg{width:52px!important}}
+</style><style id="quotefit">/* 독자 찬사 글자 줄임 */.qt blockquote{font-size:16.5px!important;line-height:1.7!important}.qt.lead blockquote{font-size:clamp(17px,1.7vw,21px)!important;font-weight:600!important}.qt .stars{font-size:13px!important;letter-spacing:2px}.qt figcaption{font-size:13.5px!important}.quotes{gap:20px!important}</style><style id="headslim">/* 각 화면 머리말(제목 띠)을 작게 */.pagehead{padding-block:18px 14px!important;min-height:0!important}.pagehead h1{font-size:clamp(21px,2.2vw,28px)!important;margin:2px 0 0!important}.pagehead .lede{font-size:14.5px!important;margin-top:4px!important;max-width:640px}.pagehead .eyebrow{font-size:11px!important}#v-desk .deskFeat{grid-template-columns:150px 1fr!important;gap:28px!important;align-items:start!important}#v-desk .deskFeat .cover{width:150px!important;max-width:150px!important;padding:0!important;background:none!important;aspect-ratio:auto!important;box-shadow:4px 10px 20px rgba(30,40,30,.2)}#v-desk .deskFeat .cover img{width:100%!important;height:auto!important}#v-desk section{padding-block:28px!important}@media (max-width:600px){#v-desk .deskFeat{grid-template-columns:104px 1fr!important;gap:16px!important}#v-desk .deskFeat .cover{width:104px!important;max-width:104px!important}}</style><style id="quoteslim">/* 독자 찬사: 작은 카드, 좁은 간격 */
+#v-books section.alt{padding-block:24px!important}
+#v-books section.alt h2{font-size:clamp(18px,1.8vw,22px)!important;margin:4px 0 2px!important}
+#v-books section.alt .lede{font-size:14px!important;margin:0 0 6px!important}
+#v-books .quotes{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))!important;gap:10px!important;margin-top:10px!important;align-items:start!important}
+#v-books .qt,#v-books .qt.lead{grid-column:auto!important;background:#fffdf8!important;border:1px solid var(--line)!important;border-radius:6px!important;padding:12px 14px!important;gap:4px!important}
+#v-books .qt blockquote,#v-books .qt.lead blockquote{font-size:14.5px!important;line-height:1.6!important;font-weight:400!important;font-family:inherit!important}
+#v-books .qt .stars{font-size:11px!important;letter-spacing:1px!important}
+#v-books .qt figcaption{font-size:12.5px!important}
 </style></head><body><a class="skip" href="#try">암송 체험 / Try the demo</a><header class="bar"><div class="in" style="position:relative">
   <a class="brand" href="#home"><span class="seal logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="146 20 128 128" aria-hidden="true"><g fill="#a8833a"><path d="M164 34 Q186 28 203 34 L203 70 L164 70 Z"/><path d="M217 34 Q234 28 256 34 L256 70 L217 70 Z"/><path d="M164 84 L203 84 L203 140 Q186 134 164 140 Z"/><path d="M217 84 L256 84 L256 140 Q234 134 217 140 Z"/></g></svg></span><span><span class="en">Amen Seowon</span><span class="ko">아멘서원</span><small>AMEN PRESS</small></span></a>
   <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
@@ -661,7 +670,7 @@ footer .bizinfo{margin:10px 0 4px!important}
       <div><span class="meta" style="color:var(--gold);font-weight:800"><span class="en">Son Myung-sook · Amen Seowon</span><span class="ko">손명숙 지음 · 아멘서원</span></span>
       <h2 style="margin-top:6px"><span class="en">At the Crossroads</span><span class="ko">십자가 길목에서</span></h2>
       <p class="lede"><span class="en">By Son Myung-sook. Published by Amen Seowon.</span><span class="ko">손명숙 지음 · 아멘서원 펴냄</span></p>
-      <p class="note"><span class="en">Your book can be next: sermons, testimonies and lectures shaped into a book that lasts.</span><span class="ko">다음 책은 당신의 책일 수 있습니다. 설교, 간증, 강의를 오래 남는 책으로 엮어 드립니다.</span></p></div>
+      <p class="note"><span class="en">Your book can be next: sermons, testimonies and lectures shaped into a book that lasts.</span><span class="ko">다음 책은 당신의 책일 수 있습니다. 설교, 간증, 강의를 오래 남는 책으로 엮어 드립니다.</span></p><p style="margin-top:8px"><a class="btn" href="crossroads.html" style="padding:8px 16px;font-size:14px"><span class="ko">자세히 보기 · 목차 · 추천사 ›</span><span class="en">Details · Contents · Foreword ›</span></a></p></div>
     </div>
     </div>
     <div class="desk">
@@ -941,7 +950,7 @@ var prev=window._phoneRestart;window._phoneRestart=function(){if(prev)try{prev.a
 new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();
 </script>
-<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v36 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
+<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v41 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
 (function(){try{var cur=(document.getElementById('siteVer')||{}).textContent||'';
 fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){
 var m=t.match(/id="siteVer"[^>]*>([^<]*)</);if(m&&m[1].trim()!==cur.trim()&&!sessionStorage.getItem('amsvReload')){
