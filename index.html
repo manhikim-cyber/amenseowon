@@ -409,6 +409,12 @@ html[lang="ko"] .mx .en{display:none!important}html:not([lang="ko"]) .mx .ko{dis
 #v-try .dimg img{cursor:zoom-in}
 #v-try .dimg.zoom{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;padding:10px}
 #v-try .dimg.zoom img{max-height:96vh;width:auto;max-width:100%;cursor:zoom-out;margin:0}
+</style><style id="phonefit">/* 폰: 글자 약 2~3px 작게, 본문 양쪽 정렬 */
+@media (max-width:600px){
+ body{zoom:.86}
+ p,li,.lead,.desc,dd{text-align:justify;text-justify:inter-character;word-break:keep-all;overflow-wrap:break-word}
+ h1,h2,h3,.t,.cover *{text-align:inherit}
+}
 </style></head><body><a class="skip" href="#try">암송 체험 / Try the demo</a><header class="bar"><div class="in" style="position:relative">
   <a class="brand" href="#home"><span class="seal logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="146 20 128 128" aria-hidden="true"><g fill="#a8833a"><path d="M164 34 Q186 28 203 34 L203 70 L164 70 Z"/><path d="M217 34 Q234 28 256 34 L256 70 L217 70 Z"/><path d="M164 84 L203 84 L203 140 Q186 134 164 140 Z"/><path d="M217 84 L256 84 L256 140 Q234 134 217 140 Z"/></g></svg></span><span><span class="en">Amen Seowon</span><span class="ko">아멘서원</span><small>AMEN PRESS</small></span></a>
   <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
@@ -427,7 +433,7 @@ html[lang="ko"] .mx .en{display:none!important}html:not([lang="ko"]) .mx .ko{dis
       <div>
         <span class="eyebrow"><span class="en">THE WORD. THE MEMORY. THE LIFE.</span><span class="ko">말씀을 기억하고, 삶이 변화되다</span></span>
         <h1><span class="en">Scripture learned once, <em>kept for life.</em></span><span class="ko">한 번 외운 말씀, <em>평생 간다.</em></span></h1>
-        <p><span class="en">Amen Seowon publishes books of sound doctrine and tools for keeping God's Word. Our first app, <b style="color:var(--mastInk)">Keyword Scripture Memory</b>, brings a method refined over thirty years of pastoral ministry to 1,379 carefully chosen passages.</span><span class="ko">아멘서원은 바른 교리를 담은 책과 하나님의 말씀을 간직하게 돕는 도구를 펴냅니다. <b style="color:var(--mastInk)">중범위 성경암송</b> 앱은 30년 목회 속에서 다듬어 온 암송법을 개역개정 1,379구절에 담았습니다. 영어판 Keyword Scripture Memory도 준비하고 있습니다.</span></p>
+        <p><span class="en">Amen Seowon publishes books of sound doctrine and tools for keeping God's Word. Our first app, <b style="color:var(--mastInk)">Keyword Scripture Memory</b>, helps believers keep what they memorize for life, with far less time and effort, across 1,379 carefully chosen passages.</span><span class="ko">아멘서원은 바른 교리를 담은 책과 하나님의 말씀을 간직하게 돕는 도구를 펴냅니다. <b style="color:var(--mastInk)">중범위 성경암송</b> 앱은 한 번 외운 말씀이 평생 잊히지 않고, 외우는 시간은 줄어들도록 돕는 도구입니다. 개역개정 1,379구절을 담았습니다. 영어판 Keyword Scripture Memory도 준비하고 있습니다.</span></p>
         <div class="heroBtns"><a class="btn" href="#try"><span class="en">Try a card</span><span class="ko">카드 체험하기</span></a><a class="btn ghost" href="#method"><span class="en">How it works</span><span class="ko">암송 원리 보기</span></a></div>
       </div>
       <div class="phoneWrap">
@@ -616,7 +622,7 @@ html[lang="ko"] .mx .en{display:none!important}html:not([lang="ko"]) .mx .ko{dis
     <div>
       <span class="eyebrow"><span class="en">About the author</span><span class="ko">저자 소개</span></span>
       <h2><span class="en">Man-yeol Kim</span><span class="ko">김만열</span></h2>
-      <p><span class="en">Pastor of Yein Church in Goyang, Korea (The General Assembly of Presbyterian Church in Korea, Baekseok). He has memorized Scripture with paper cards and a pencil for some thirty years. Out of that practice he chose 1,379 passages and built the method behind Keyword Scripture Memory, for pastors, seminary students, missionaries and church members who want to keep God's Word for life.</span><span class="ko">예인교회 담임목사(대한예수교장로회 백석). 30년 가까이 종이 카드와 연필로 말씀을 암송해 왔습니다. 그 경험에서 1,379구절을 고르고 중범위 암송법을 세웠습니다. 말씀을 평생 간직하려는 목회자, 신학생, 선교사, 성도를 위한 것입니다.</span></p>
+      <p><span class="en">Pastor of Yein Church in Goyang, Korea (The General Assembly of Presbyterian Church in Korea, Baekseok). To help others keep God's Word for life and save time along the way, he chose 1,379 passages and built the method behind Keyword Scripture Memory, for pastors, seminary students, missionaries and church members who want to keep God's Word for life.</span><span class="ko">예인교회 담임목사(대한예수교장로회 백석). 말씀을 외우는 이들이 한 번 외운 말씀을 평생 잊지 않고, 그 과정의 시간을 아끼도록 돕고자 1,379구절을 고르고 중범위 암송법을 세웠습니다. 말씀을 평생 간직하려는 목회자, 신학생, 선교사, 성도를 위한 것입니다.</span></p>
     </div>
     <div id="contact">
       <span class="eyebrow"><span class="en">Contact</span><span class="ko">연락처</span></span>
@@ -868,7 +874,7 @@ var prev=window._phoneRestart;window._phoneRestart=function(){if(prev)try{prev.a
 new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();
 </script>
-<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v16 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
+<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v18 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
 (function(){try{var cur=(document.getElementById('siteVer')||{}).textContent||'';
 fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){
 var m=t.match(/id="siteVer"[^>]*>([^<]*)</);if(m&&m[1].trim()!==cur.trim()&&!sessionStorage.getItem('amsvReload')){
