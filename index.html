@@ -498,7 +498,15 @@ html[lang="en"] p,html[lang="en"] dd,html[lang="en"] blockquote,html[lang="en"] 
 #v-books .bk p,#v-books .bk li{font-size:14.5px!important;line-height:1.5!important}
 #v-books .qt blockquote{line-height:1.5!important}
 @media (max-width:640px){.w p,.w dd,.who div{font-size:13.5px!important}.quote p{font-size:12.5px!important}.toc li{font-size:12.5px!important}#v-books .bk p,#v-books .bk li{font-size:13.5px!important}}
-html[lang="en"] .toc li b{display:inline-block;min-width:3.9em!important;margin-right:4px}@media (max-width:640px){html[lang="en"] p,html[lang="en"] dd,html[lang="en"] blockquote{text-align:left!important;text-align-last:left!important}}</style></head><body><a class="skip" href="#try">암송 체험 / Try the demo</a><header class="bar"><div class="in" style="position:relative">
+html[lang="en"] .toc li b{display:inline-block;min-width:3.9em!important;margin-right:4px}@media (max-width:640px){html[lang="en"] p,html[lang="en"] dd,html[lang="en"] blockquote{text-align:left!important;text-align-last:left!important}}</style><style id="v49">/* 책 소개 2px 작게, 자간 좁게, 목차 1열 */
+.w p,.w dd,.who div{font-size:12px!important;line-height:1.5!important}
+.quote p{font-size:11.5px!important}
+#v-books .bk p,#v-books .bk li{font-size:12.5px!important}
+html[lang="ko"] p,html[lang="ko"] li,html[lang="ko"] dd,html[lang="ko"] blockquote{letter-spacing:-.05em!important}
+.toc{grid-template-columns:1fr!important;gap:0!important}
+.toc li{font-size:12.5px!important;line-height:1.3!important;padding:2px 0!important}
+@media (max-width:640px){.w p,.w dd,.who div{font-size:11.5px!important}.quote p{font-size:11px!important}#v-books .bk p,#v-books .bk li{font-size:11.5px!important}.toc{grid-template-columns:1fr!important}.toc li{font-size:12px!important}}
+html .toc li,html .toc li span{word-spacing:0!important;letter-spacing:-.02em!important}</style></head><body><a class="skip" href="#try">암송 체험 / Try the demo</a><header class="bar"><div class="in" style="position:relative">
   <a class="brand" href="#home"><span class="seal logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="146 20 128 128" aria-hidden="true"><g fill="#a8833a"><path d="M164 34 Q186 28 203 34 L203 70 L164 70 Z"/><path d="M217 34 Q234 28 256 34 L256 70 L217 70 Z"/><path d="M164 84 L203 84 L203 140 Q186 134 164 140 Z"/><path d="M217 84 L256 84 L256 140 Q234 134 217 140 Z"/></g></svg></span><span><span class="en">Amen Seowon</span><span class="ko">아멘서원</span><small>AMEN PRESS</small></span></a>
   <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
   <ul class="menu" id="menu">
@@ -959,7 +967,7 @@ var prev=window._phoneRestart;window._phoneRestart=function(){if(prev)try{prev.a
 new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();
 </script>
-<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v48 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
+<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v49 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
 (function(){try{var cur=(document.getElementById('siteVer')||{}).textContent||'';
 fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){
 var m=t.match(/id="siteVer"[^>]*>([^<]*)</);if(m&&m[1].trim()!==cur.trim()&&!sessionStorage.getItem('amsvReload')){
