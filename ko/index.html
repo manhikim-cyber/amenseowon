@@ -469,6 +469,17 @@ try{speechSynthesis.getVoices();}catch(e){}
 #v-home .feat{grid-template-columns:150px 1fr!important}#v-home .feat .cover{width:150px!important;max-width:150px!important}
 #v-plans .prod>img,#v-plans .pcov{height:auto!important;width:150px!important;max-width:150px!important}
 @media (max-width:600px){#v-home .feat{grid-template-columns:104px 1fr!important}#v-home .feat .cover{width:104px!important;max-width:104px!important}#v-plans .prod>img,#v-plans .pcov{width:104px!important;max-width:104px!important}}
+</style><style id="footslim">/* 바닥글을 가로로 짧게 */
+footer{padding-block:22px calc(18px + env(safe-area-inset-bottom,0px))!important;font-size:13px!important}
+footer .fcols{display:flex!important;flex-wrap:wrap;align-items:center;gap:10px 28px!important}
+footer .fcols>div:first-child{display:flex;align-items:center;gap:14px}
+footer .flogo svg{width:64px!important;margin:0!important}
+footer .fcols h4{display:none!important}
+footer .fcols>div:not(:first-child){display:flex;flex-wrap:wrap;gap:4px 16px}
+footer .fcols a{display:inline!important;padding:0!important}
+footer p{margin:6px 0!important;font-size:12.5px!important;line-height:1.6!important}
+footer .bizinfo{margin:10px 0 4px!important}
+@media (max-width:600px){footer .fcols{gap:8px 18px!important}footer .flogo svg{width:52px!important}}
 </style></head><body><a class="skip" href="#try">암송 체험 / Try the demo</a><header class="bar"><div class="in" style="position:relative">
   <a class="brand" href="#home"><span class="seal logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="146 20 128 128" aria-hidden="true"><g fill="#a8833a"><path d="M164 34 Q186 28 203 34 L203 70 L164 70 Z"/><path d="M217 34 Q234 28 256 34 L256 70 L217 70 Z"/><path d="M164 84 L203 84 L203 140 Q186 134 164 140 Z"/><path d="M217 84 L256 84 L256 140 Q234 134 217 140 Z"/></g></svg></span><span><span class="en">Amen Seowon</span><span class="ko">아멘서원</span><small>AMEN PRESS</small></span></a>
   <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
@@ -930,7 +941,7 @@ var prev=window._phoneRestart;window._phoneRestart=function(){if(prev)try{prev.a
 new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();
 </script>
-<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v35 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
+<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v36 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
 (function(){try{var cur=(document.getElementById('siteVer')||{}).textContent||'';
 fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){
 var m=t.match(/id="siteVer"[^>]*>([^<]*)</);if(m&&m[1].trim()!==cur.trim()&&!sessionStorage.getItem('amsvReload')){
