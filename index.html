@@ -1077,7 +1077,7 @@ var prev=window._phoneRestart;window._phoneRestart=function(){if(prev)try{prev.a
 new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();
 </script>
-<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v79 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
+<div id="siteVer" style="text-align:center;font-size:11px;color:#b5ae9e;padding:10px 0 18px">site v81 · 2026-12-12</div><script>/* 새 판 자동 확인: 폰 홈 화면에 저장한 경우에도 최신으로 */
 (function(){try{var now=Date.now(),lt=+(localStorage.getItem('amsvT')||0);if(now-lt<21600000)return;localStorage.setItem('amsvT',now);var cur=(document.getElementById('siteVer')||{}).textContent||'';
 fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){
 var m=t.match(/id="siteVer"[^>]*>([^<]*)</);if(m&&m[1].trim()!==cur.trim()&&!sessionStorage.getItem('amsvReload')){
